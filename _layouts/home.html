@@ -50,7 +50,7 @@ bodyClass: "page-home"
     {% assign screenshot_file = screenshot.file %}
     {% if home_lang == 'en' %}{% assign screenshot_alt = screenshot.alt_en %}{% assign screenshot_file = screenshot.file_en %}{% endif %}
     <button class="screenshot-preview" type="button" aria-label="{{ labels.zoom }}{{ screenshot_alt | escape }}">
-    <img src="{{ '/images/screenshots/' | append: screenshot_file | relative_url }}?v=3" alt="{{ screenshot_alt | escape }}" width="160" height="348" />
+    <img src="{{ '/images/screenshots/' | append: screenshot_file | relative_url }}?v=4" alt="{{ screenshot_alt | escape }}" width="160" height="348" />
     </button>
     {% endfor %}
   </div>
