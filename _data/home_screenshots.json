@@ -3,60 +3,80 @@
     "alt": "我的纸样",
     "alt_en": "My Patterns",
     "file": "zh-Hans/01-my-patterns.webp",
-    "file_en": "en/01-my-patterns.webp"
+    "file_en": "en/01-my-patterns.webp",
+    "alt_ja": "型紙ライブラリ",
+    "alt_ko": "내 패턴"
   },
   {
     "alt": "投影与裁切",
     "alt_en": "Project and Cut",
     "file": "zh-Hans/02-project-cut.webp",
-    "file_en": "en/02-project-cut.webp"
+    "file_en": "en/02-project-cut.webp",
+    "alt_ja": "投影と裁断",
+    "alt_ko": "투사와 재단"
   },
   {
     "alt": "PLT 纸样详情",
     "alt_en": "PLT Pattern Details",
     "file": "zh-Hans/03-plt-pattern-detail.webp",
-    "file_en": "en/03-plt-pattern-detail.webp"
+    "file_en": "en/03-plt-pattern-detail.webp",
+    "alt_ja": "PLT型紙の詳細",
+    "alt_ko": "PLT 패턴 상세 보기"
   },
   {
     "alt": "投影校准",
     "alt_en": "Projector Calibration",
     "file": "zh-Hans/04-calibration.webp",
-    "file_en": "en/04-calibration.webp"
+    "file_en": "en/04-calibration.webp",
+    "alt_ja": "投影サイズの調整",
+    "alt_ko": "투사 크기 보정"
   },
   {
     "alt": "纸样拼接",
     "alt_en": "Pattern Splicing",
     "file": "zh-Hans/05-splicing-pattern.webp",
-    "file_en": "en/05-splicing-pattern.webp"
+    "file_en": "en/05-splicing-pattern.webp",
+    "alt_ja": "型紙の結合",
+    "alt_ko": "패턴 합치기"
   },
   {
     "alt": "纸样打印",
     "alt_en": "Pattern Printing",
     "file": "zh-Hans/06-print.webp",
-    "file_en": "en/06-print.webp"
+    "file_en": "en/06-print.webp",
+    "alt_ja": "型紙の印刷",
+    "alt_ko": "패턴 인쇄"
   },
   {
     "alt": "尺寸标定",
     "alt_en": "Size Calibration",
     "file": "zh-Hans/07-size-setting.webp",
-    "file_en": "en/07-size-setting.webp"
+    "file_en": "en/07-size-setting.webp",
+    "alt_ja": "実寸合わせ",
+    "alt_ko": "실물 크기 맞추기"
   },
   {
     "alt": "刺绣实景预览",
     "alt_en": "Embroidery Preview",
     "file": "zh-Hans/08-embroidery-vr-preview.webp",
-    "file_en": "en/08-embroidery-vr-preview.webp"
+    "file_en": "en/08-embroidery-vr-preview.webp",
+    "alt_ja": "刺しゅうの仕上がりプレビュー",
+    "alt_ko": "자수 미리보기"
   },
   {
     "alt": "使用教程",
     "alt_en": "Tutorials",
     "file": "zh-Hans/09-tutorials.webp",
-    "file_en": "en/09-tutorials.webp"
+    "file_en": "en/09-tutorials.webp",
+    "alt_ja": "使い方ガイド",
+    "alt_ko": "사용 가이드"
   },
   {
     "alt": "用户评价",
     "alt_en": "User Reviews",
     "file": "zh-Hans/10-reviews.webp",
-    "file_en": "en/10-reviews.webp"
+    "file_en": "en/10-reviews.webp",
+    "alt_ja": "ユーザーレビュー",
+    "alt_ko": "사용자 리뷰"
   }
 ]

@@ -429,6 +429,10 @@
   background-position: left top, center bottom;
   background-repeat: repeat-x;
 
+  &.lock-scroll .header {
+    z-index: 21;
+  }
+
   .header,
   .footer {
     font-family: "PingFang SC", "Microsoft YaHei", sans-serif;

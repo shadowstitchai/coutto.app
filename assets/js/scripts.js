@@ -16,6 +16,36 @@ menuTrigger.onclick = function() {
     body.classList.toggle('lock-scroll')
 }
 
+const languageSwitcher = document.querySelector('.language-switcher');
+if (languageSwitcher) {
+    const languageTrigger = languageSwitcher.querySelector('summary');
+    const languageOptions = languageSwitcher.querySelector('.language-options');
+    let mouseOverLanguageSwitcher = false;
+    languageSwitcher.addEventListener('pointerenter', function(event) {
+        if (event.pointerType !== 'mouse') return;
+        mouseOverLanguageSwitcher = true;
+        languageSwitcher.open = true;
+    });
+    languageSwitcher.addEventListener('pointerleave', function(event) {
+        if (event.pointerType !== 'mouse') return;
+        mouseOverLanguageSwitcher = false;
+        if (!languageOptions.contains(document.activeElement)) languageSwitcher.open = false;
+    });
+    languageTrigger.addEventListener('click', function(event) {
+        if (mouseOverLanguageSwitcher && languageSwitcher.open && event.detail > 0) event.preventDefault();
+    });
+    document.addEventListener('click', function(event) {
+        if (!languageSwitcher.contains(event.target)) languageSwitcher.open = false;
+    });
+    languageSwitcher.addEventListener('focusout', function(event) {
+        if (event.relatedTarget && !languageSwitcher.contains(event.relatedTarget)) languageSwitcher.open = false;
+    });
+    languageSwitcher.addEventListener('keydown', function(event) {
+        if (event.key !== 'Escape' || !languageSwitcher.open) return;
+        languageSwitcher.open = false;
+        languageTrigger.focus();
+    });
+}
 
 var screenshotDialog = document.querySelector('.screenshot-dialog');
 if (screenshotDialog) {

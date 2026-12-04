@@ -3,9 +3,17 @@
     <div class="row">
       <div class="col-12">
         <div class="footer-inner">
+          {% if page.lang == 'ja' %}
+          <h2 class="footer-title">©2026 Coutto Sew · ソーイングをもっと楽しく</h2>
+          <p class="footer-tagline"><a href="https://coutto.app/en/termsofservice/" hreflang="en" target="_blank" rel="noopener">利用規約（英語）</a> · <a href="https://coutto.app/en/privacypolicy/" hreflang="en" target="_blank" rel="noopener">プライバシーポリシー（英語）</a></p>
+          {% elsif page.lang == 'ko' %}
+          <h2 class="footer-title">©2026 Coutto Sew · 더 즐거운 소잉</h2>
+          <p class="footer-tagline"><a href="https://coutto.app/en/termsofservice/" hreflang="en" target="_blank" rel="noopener">이용약관 (영어)</a> · <a href="https://coutto.app/en/privacypolicy/" hreflang="en" target="_blank" rel="noopener">개인정보 처리방침 (영어)</a></p>
+          {% else %}
           <h2 class="footer-title">{% if page.lang == 'en' %}©2026 Coutto Sew · Sew with confidence{% else %}©2026 纽扣缝纫 · 让每个人都自信手作{% endif %}</h2>
           {% if page.lang == 'en' %}{% assign legal_origin = 'https://coutto.app/en' %}{% else %}{% assign legal_origin = 'https://coutto.cn/zh' %}{% endif %}
           <p class="footer-tagline"><a href="{{ legal_origin }}/termsofservice/" target="_blank" rel="noopener">{% if page.lang == 'en' %}Terms of Use{% else %}服务条款{% endif %}</a> · <a href="{{ legal_origin }}/privacypolicy/" target="_blank" rel="noopener">{% if page.lang == 'en' %}Privacy{% else %}隐私政策{% endif %}</a>{% unless page.lang == 'en' %} · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">京ICP备2026038559号-3</a> · <a href="https://beian.mps.gov.cn/#/query/webSearch?code=11010602202879" target="_blank" rel="noopener">京公网安备11010602202879号</a>{% endunless %}</p>
+          {% endif %}
         </div>
       </div>
     </div>

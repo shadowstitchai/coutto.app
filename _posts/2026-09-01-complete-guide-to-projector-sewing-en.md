@@ -6,6 +6,7 @@ lang: "en"
 permalink: "/en/2026/09/complete-guide-to-projector-sewing/"
 translation_url: "/zh/2026/09/complete-guide-to-projector-sewing/"
 translation_lang: "zh-CN"
+translation_key: "complete-guide-to-projector-sewing"
 image: "/images/blog/complete-guide-to-projector-sewing/img-002.avif"
 description: "Projector sewing guide: choose a projector, mirror your phone, calibrate, and project patterns onto fabric at real size."
 order: 1

@@ -6,6 +6,7 @@ lang: "zh-CN"
 permalink: "/zh/2026/09/how-to-choose-a-sewing-projector/"
 translation_url: "/en/2026/09/how-to-choose-a-sewing-projector/"
 translation_lang: "en"
+translation_key: "how-to-choose-a-sewing-projector"
 image: "/images/blog/how-to-choose-a-sewing-projector/img-006.avif"
 description: "缝纫投影仪怎么选：先看投射比和分辨率，短焦就能把纸样投到裁布台上。"
 order: 3

@@ -6,6 +6,7 @@ lang: "zh-CN"
 permalink: "/zh/2026/09/complete-guide-to-projector-sewing/"
 translation_url: "/en/2026/09/complete-guide-to-projector-sewing/"
 translation_lang: "en"
+translation_key: "complete-guide-to-projector-sewing"
 image: "/images/blog/complete-guide-to-projector-sewing/img-002.avif"
 description: "投影仪缝纫完整指南：从选投影仪、安装投屏到校准，把纸样按真实尺寸投影到面料上裁切。"
 order: 1

@@ -6,6 +6,7 @@ lang: "zh-CN"
 permalink: "/zh/2026/09/hy450c-vesa-projector-stand/"
 translation_url: "/en/2026/09/hy450c-vesa-projector-stand/"
 translation_lang: "en"
+translation_key: "hy450c-vesa-projector-stand"
 image: "/images/blog/hy450c-vesa-projector-stand/img-014.avif"
 description: "缝纫投影支架：用 3D 打印 VESA 转接器和落地支架，免打孔安装 HY450C 投影仪。"
 order: 4

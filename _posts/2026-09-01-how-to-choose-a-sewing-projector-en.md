@@ -6,6 +6,7 @@ lang: "en"
 permalink: "/en/2026/09/how-to-choose-a-sewing-projector/"
 translation_url: "/zh/2026/09/how-to-choose-a-sewing-projector/"
 translation_lang: "zh-CN"
+translation_key: "how-to-choose-a-sewing-projector"
 image: "/images/blog/how-to-choose-a-sewing-projector/img-006.avif"
 description: "Sewing projector guide: compare throw ratio and resolution, then pick a short-throw model that can project patterns onto a cutting table."
 order: 3

@@ -8,7 +8,36 @@ main:
     url: "/tutorials/"
     url_en: "/en/tutorials/"
     weight: 1
-  - name: "English"
-    name_en: "中文"
-    url: "/en/"
-    weight: 3
+ja:
+  - name: "使い方ガイド"
+    url: "/ja/tutorials/"
+    weight: 1
+ko:
+  - name: "사용 가이드"
+    url: "/ko/tutorials/"
+    weight: 1
+languages:
+  zh-CN:
+    name: "中文"
+    label: "选择语言"
+    home: "/"
+    tutorials: "/tutorials/"
+    back_to_tutorials: "返回博客"
+  en:
+    name: "English"
+    label: "Select language"
+    home: "/en/"
+    tutorials: "/en/tutorials/"
+    back_to_tutorials: "Back to Tutorials"
+  ja:
+    name: "日本語"
+    label: "言語を選択"
+    home: "/ja/"
+    tutorials: "/ja/tutorials/"
+    back_to_tutorials: "使い方ガイド一覧に戻る"
+  ko:
+    name: "한국어"
+    label: "언어 선택"
+    home: "/ko/"
+    tutorials: "/ko/tutorials/"
+    back_to_tutorials: "가이드 목록으로 돌아가기"

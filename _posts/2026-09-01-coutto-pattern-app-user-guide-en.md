@@ -6,6 +6,7 @@ lang: "en"
 permalink: "/en/2026/09/coutto-pattern-app-user-guide/"
 translation_url: "/zh/2026/09/coutto-pattern-app-user-guide/"
 translation_lang: "zh-CN"
+translation_key: "coutto-pattern-app-user-guide"
 image: "/images/blog/coutto-pattern-app-user-guide/img-021.avif"
 description: "Coutto Sew guide: calibrate the projection grid, then project digital patterns onto fabric at real size before you cut."
 order: 2

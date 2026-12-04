@@ -1,0 +1,33 @@
+{% assign languages = site.data.menus.languages %}
+{% assign current_language = page.lang | default: 'en' %}
+{% assign current_option = languages[current_language] %}
+<details class="language-switcher">
+  <summary class="language-link">
+    <span class="visually-hidden">{{ current_option.label }} · </span><span class="menu-label">{{ current_option.name }}</span>
+    <svg class="language-chevron" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg>
+  </summary>
+  <ul class="language-options">
+    {% for language in languages %}
+      {% assign option_code = language[0] %}
+      {% assign option = language[1] %}
+      {% assign tutorial_translation = tutorial_translations | where: 'lang', option_code | first %}
+      {% assign option_url = option.home %}
+      {% if option_code == current_language %}
+        {% assign option_url = page.url %}
+      {% elsif tutorial_translation %}
+        {% assign option_url = tutorial_translation.url %}
+      {% elsif option_code == page.translation_lang and page.translation_url %}
+        {% assign option_url = page.translation_url %}
+      {% endif %}
+      <li>
+        <a href="{{ option_url | relative_url }}" lang="{{ option_code }}" hreflang="{{ option_code }}"{% if option_code == current_language %} aria-current="page"{% endif %}>
+          <span class="language-option-label">
+            {{ option.name }}
+            {% if option_code == current_language %}<svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m3.5 8 3 3 6-6"/></svg>{% endif %}
+          </span>
+          <span class="language-code" aria-hidden="true">{{ option_code | upcase }}</span>
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</details>

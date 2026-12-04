@@ -68,14 +68,14 @@
     {
       "question": "Supported devices?",
       "answers": [
-        "Coutto Sew runs on iPhone, iPad, and Android phones and tablets.",
-        "For projector calibration and fabric cutting, we recommend a larger screen such as an iPad or Android tablet for a clearer view and easier controls."
+        "Coutto Sew is available on iPhone and iPad. The Android version is coming soon.",
+        "An iPad gives you a larger screen for adjusting the projection and cutting fabric."
       ]
     },
     {
       "question": "Supported OS versions?",
       "answers": [
-        "iOS 17 or later on iPhone and iPad; Android 8.0 (API 26) or later on Android devices.",
+        "Coutto Sew requires iOS 17 or later on iPhone and iPadOS 17 or later on iPad.",
         "Keep your system and the app up to date for the best experience and compatibility."
       ]
     },

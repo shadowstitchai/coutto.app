@@ -6,6 +6,7 @@ lang: "zh-CN"
 permalink: "/zh/2026/09/coutto-pattern-app-user-guide/"
 translation_url: "/en/2026/09/coutto-pattern-app-user-guide/"
 translation_lang: "en"
+translation_key: "coutto-pattern-app-user-guide"
 image: "/images/blog/coutto-pattern-app-user-guide/img-021.avif"
 description: "纽扣缝纫使用指南：校准投影网格，再把数字纸样按真实尺寸投影到面料上裁切。"
 order: 2

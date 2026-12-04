@@ -8,10 +8,21 @@
   <title>{% if page.title %}{{page.title}}{% else %}{{ site.title | escape }}{% endif %}</title>
   {% assign cn_origin = "https://coutto.cn" %}
   {% assign app_origin = "https://coutto.app" %}
+  {% if page.translation_key %}
+    {% if page.layout == "post" %}
+      {% assign tutorial_translations = site.posts | where: 'translation_key', page.translation_key %}
+    {% else %}
+      {% assign tutorial_translations = site.html_pages | where: 'translation_key', page.translation_key %}
+    {% endif %}
+  {% endif %}
   {% if page.lang == "en" %}
     {% assign canonical_origin = app_origin %}
     {% assign en_path = page.url %}
     {% assign zh_path = page.translation_url %}
+  {% elsif page.lang == "ja" or page.lang == "ko" %}
+    {% assign canonical_origin = app_origin %}
+    {% assign en_path = "/en/" %}
+    {% assign zh_path = "/" %}
   {% else %}
     {% assign canonical_origin = cn_origin %}
     {% assign zh_path = page.url %}
@@ -20,15 +31,39 @@
   {% assign canonical_url = canonical_origin | append: page.url %}
   <link rel="canonical" href="{{ canonical_url }}">
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  {% if page.translation_url %}<link rel="alternate" hreflang="zh-CN" href="{{ cn_origin }}{{ zh_path }}" />
+  {% if tutorial_translations %}
+    {% for alternate in tutorial_translations %}
+      {% assign alternate_origin = app_origin %}
+      {% if alternate.lang == 'zh-CN' %}{% assign alternate_origin = cn_origin %}{% endif %}
+  <link rel="alternate" hreflang="{{ alternate.lang }}" href="{{ alternate_origin }}{{ alternate.url }}" />
+      {% if alternate.lang == 'en' %}
+  <link rel="alternate" hreflang="x-default" href="{{ alternate_origin }}{{ alternate.url }}" />
+      {% endif %}
+    {% endfor %}
+  {% elsif page.translation_url or page.layout == "home" %}<link rel="alternate" hreflang="zh-CN" href="{{ cn_origin }}{{ zh_path }}" />
   <link rel="alternate" hreflang="en" href="{{ app_origin }}{{ en_path }}" />
+  {% if page.layout == "home" %}
+  <link rel="alternate" hreflang="ja" href="{{ app_origin }}/ja/" />
+  <link rel="alternate" hreflang="ko" href="{{ app_origin }}/ko/" />
+  {% endif %}
   <link rel="alternate" hreflang="x-default" href="{{ app_origin }}{{ en_path }}" />{% endif %}
   <link rel="describedby" type="text/markdown" href="{{ '/llms.txt' | absolute_url }}" />
   <link rel="icon" href="{{ '/favicon.ico' | relative_url }}?v={{ site.time | date: '%s' }}" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ '/favicon-32.png' | relative_url }}?v={{ site.time | date: '%s' }}">
   <link href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}" rel="stylesheet">
+  <link href="{{ '/assets/css/language-switcher.css' | relative_url }}?v={{ site.time | date: '%s' }}" rel="stylesheet">
 
   {% if page.layout == 'pricing-zh' %}<link href="{{ '/assets/css/pricing-zh.css' | relative_url }}?v={{ site.time | date: '%s' }}" rel="stylesheet">{% endif %}
+  {% if page.layout == 'home' %}
+    {% if page.lang == 'ja' or page.lang == 'ko' %}
+  <link href="{{ '/assets/css/home-' | append: page.lang | append: '.css' | relative_url }}?v={{ site.time | date: '%s' }}" rel="stylesheet">
+    {% endif %}
+  {% endif %}
+  {% if page.translation_key %}
+    {% if page.lang == 'ja' or page.lang == 'ko' %}
+  <link href="{{ '/assets/css/tutorial-locales.css' | relative_url }}?v={{ site.time | date: '%s' }}" rel="stylesheet">
+    {% endif %}
+  {% endif %}
 
   {% if page.description %}<meta name="description" content="{{ page.description }}" />{% endif %}
   {% if page.meta_title %}<meta property="og:title" content="{{ page.meta_title }}"/>{% else %}<meta property="og:title" content="{{ page.title }}"/>{% endif %}
@@ -51,8 +86,8 @@
       "name": "Shadow Stitch"
     }
   }</script>
-  {% assign home_faqs = site.data.home_faqs %}
-  {% if page.lang == "en" %}{% assign home_faqs = site.data.home_en.faqs %}{% endif %}
+  {% assign home_data_key = 'home_' | append: page.lang %}
+  {% assign home_faqs = site.data[home_data_key].faqs | default: site.data.home_faqs %}
   <script type="application/ld+json">{
     "@context": "https://schema.org",
     "@type": "FAQPage",

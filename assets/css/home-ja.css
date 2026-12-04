@@ -1,0 +1,31 @@
+@font-face {
+  font-family: "Noto Serif JP";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("../fonts/noto-serif-jp-home.ttf") format("truetype");
+}
+
+@font-face {
+  font-family: "Noto Sans JP";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/noto-sans-jp-home.ttf") format("truetype");
+}
+
+.page-home,
+.page-home .header,
+.page-home .footer,
+.page-home .main-menu-mobile ul,
+.page-home .home-faq .faq-title,
+.page-home .home-faq .faq-item,
+.page-home .header .brand-english,
+.page-home .header .language-link .menu-label {
+  font-family: "Noto Sans JP", "Hiragino Sans", Meiryo, sans-serif;
+}
+
+.page-home .landing-hero h1,
+.page-home .landing-features .feature-title {
+  font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+}

@@ -5,12 +5,10 @@ bodyClass: "page-home"
 
 {% assign home_lang = page.lang | default: 'zh-CN' %}
 {% assign labels = site.data.home_ui[home_lang] %}
-{% assign home_services = site.data.home_services %}
-{% assign home_faqs = site.data.home_faqs %}
-{% if home_lang == 'en' %}
-  {% assign home_services = site.data.home_en.services %}
-  {% assign home_faqs = site.data.home_en.faqs %}
-{% endif %}
+{% assign home_data_key = 'home_' | append: home_lang %}
+{% assign home_data = site.data[home_data_key] %}
+{% assign home_services = home_data.services | default: site.data.home_services %}
+{% assign home_faqs = home_data.faqs | default: site.data.home_faqs %}
 
 <section class="landing-hero">
   <div class="container">
@@ -46,9 +44,14 @@ bodyClass: "page-home"
 <section class="landing-screenshots container" aria-label="{{ labels.screenshots }}">
   <div id="screenshots-track" class="screenshots-track" tabindex="0" aria-label="{{ labels.scroll }}">
     {% for screenshot in site.data.home_screenshots %}
-    {% assign screenshot_alt = screenshot.alt %}
-    {% assign screenshot_file = screenshot.file %}
-    {% if home_lang == 'en' %}{% assign screenshot_alt = screenshot.alt_en %}{% assign screenshot_file = screenshot.file_en %}{% endif %}
+    {% assign alt_key = 'alt_' | append: home_lang %}
+    {% assign file_key = 'file_' | append: home_lang %}
+    {% assign screenshot_alt = screenshot[alt_key] | default: screenshot.alt %}
+    {% if home_lang == 'zh-CN' %}
+      {% assign screenshot_file = screenshot.file %}
+    {% else %}
+      {% assign screenshot_file = screenshot[file_key] | default: screenshot.file_en %}
+    {% endif %}
     <button class="screenshot-preview" type="button" aria-label="{{ labels.zoom }}{{ screenshot_alt | escape }}">
     <img src="{{ '/images/screenshots/' | append: screenshot_file | relative_url }}?v=4" alt="{{ screenshot_alt | escape }}" width="160" height="348" />
     </button>

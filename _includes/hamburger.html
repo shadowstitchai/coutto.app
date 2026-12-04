@@ -1,4 +1,4 @@
-<button id="toggle-main-menu-mobile" class="hamburger hamburger--slider" type="button" aria-label="Mobile Menu">
+<button id="toggle-main-menu-mobile" class="hamburger hamburger--slider" type="button" aria-label="{% if page.lang == 'ja' %}メニュー{% elsif page.lang == 'ko' %}메뉴{% else %}Mobile Menu{% endif %}">
   <span class="hamburger-box">
     <span class="hamburger-inner"></span>
   </span>

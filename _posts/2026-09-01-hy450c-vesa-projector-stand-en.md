@@ -6,6 +6,7 @@ lang: "en"
 permalink: "/en/2026/09/hy450c-vesa-projector-stand/"
 translation_url: "/zh/2026/09/hy450c-vesa-projector-stand/"
 translation_lang: "zh-CN"
+translation_key: "hy450c-vesa-projector-stand"
 image: "/images/blog/hy450c-vesa-projector-stand/img-014.avif"
 description: "Sewing projector stand: mount an HY450C with a 3D-printed VESA adapter and a floor stand, without drilling."
 order: 4

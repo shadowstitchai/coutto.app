@@ -1,0 +1,20 @@
+html[lang="ja"] {
+  --tutorial-font: "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+}
+
+html[lang="ko"] {
+  --tutorial-font: "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+}
+
+:is(.page-blog, .page-post) .wrapper > .container,
+:is(.page-blog, .page-post) .header,
+:is(.page-blog, .page-post) .footer,
+:is(.page-blog, .page-post) .main-menu-mobile ul {
+  font-family: var(--tutorial-font);
+}
+
+:is(.page-blog, .page-post) .wrapper > .container *,
+:is(.page-blog, .page-post) .header .brand-english,
+:is(.page-blog, .page-post) .header .language-link .menu-label {
+  font-family: inherit;
+}
