@@ -81,9 +81,13 @@ bodyClass: "page-home"
   </div>
 </section>
 
+{% if labels.reviews %}
+  {% include home-reviews.html %}
+{% endif %}
+
 <section class="home-faq" aria-labelledby="faq-title">
   <div class="container">
-    <h2 id="faq-title" class="faq-title">{{ labels.faq }}</h2>
+    <h2 id="faq-title" class="home-section-title">{{ labels.faq }}</h2>
     <div class="faq-list">
       {% for faq in home_faqs %}
       <details class="faq-item" name="home-faq"{% if forloop.first %} open{% endif %}>

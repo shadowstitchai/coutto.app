@@ -1,0 +1,40 @@
+<section class="home-reviews" aria-labelledby="reviews-title">
+  <div class="container">
+    <h2 id="reviews-title" class="home-section-title">{{ labels.reviews }}</h2>
+    <div class="review-wall">
+      {% for review in site.data.home_reviews %}
+        {% assign copy = review[home_lang] %}
+        <article class="review-card">
+          <header class="review-header">
+            <span class="review-avatar" aria-hidden="true">
+              {% if review.avatar %}
+                <img src="{{ review.avatar | relative_url }}" alt="" width="40" height="40" loading="lazy">
+              {% elsif review.source == 'app_store' %}
+                <img src="{{ '/images/reviews/apple.svg' | relative_url }}" alt="" width="15" height="15">
+              {% else %}
+                <img src="{{ '/images/reviews/xiaohongshu.svg' | relative_url }}" alt="" width="22" height="15">
+              {% endif %}
+            </span>
+            <div>
+              <h3>{{ copy.name | escape }}</h3>
+              <p class="review-source">
+                {% if review.source == 'app_store' %}{{ labels.review_app_store }}{% else %}{{ labels.review_xiaohongshu }}{% endif %}
+              </p>
+            </div>
+          </header>
+          {% if review.source == 'app_store' and review.rating %}
+            <div class="review-rating" role="img" aria-label="{{ labels.review_rating | replace: '%rating%', review.rating | escape }}">
+              {% for star in (1..5) %}
+                <span class="review-star{% if star <= review.rating %} is-filled{% endif %}" aria-hidden="true"></span>
+              {% endfor %}
+            </div>
+          {% endif %}
+          <blockquote class="review-text">{{ copy.text | escape }}</blockquote>
+          {% if review.image %}
+            <img class="review-image" src="{{ review.image.path | relative_url }}" alt="{{ copy.image_alt | escape }}" width="{{ review.image.width }}" height="{{ review.image.height }}" loading="lazy">
+          {% endif %}
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>

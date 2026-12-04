@@ -345,15 +345,16 @@
     }
   }
 
+  .home-section-title {
+    max-width: none;
+    margin: 0 0 24px;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 40px;
+  }
+
   .home-faq {
     padding: 60px 0 80px;
-    .faq-title {
-      max-width: none;
-      margin: 0 0 24px;
-      font-size: 28px;
-      font-weight: 500;
-      line-height: 40px;
-    }
     .faq-list {
       max-width: none;
     }
@@ -594,7 +595,7 @@ html[lang="en"] {
       font-family: "Noto Serif", serif;
     }
     .home-faq .faq-item,
-    .home-faq .faq-title {
+    .home-section-title {
       font-family: inherit;
     }
   }

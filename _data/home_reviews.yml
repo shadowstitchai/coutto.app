@@ -1,0 +1,102 @@
+- source: app_store
+  rating: 5
+  zh-CN:
+    name: Mr.Ahbu
+    text: 最近开始尝试 MYOG，做点户外装备，想试试做个轻量化的背包，上手才发现光是处理纸样就挺麻烦的，头大。后来在一个户外装备群里看到有人推荐了这个 纽扣纸样 App，说可以用投影仪把电子纸样等比投影到布料上，能省很多事，正好我也有投影仪，就装来试试。在 iPad 上导入纸样 PDF 文件后，摸索了一会儿基本就顺利用上了，比想象中容易。 对我来说，最喜欢的就是省去了打印、裁纸和拼接这些步骤，可以把更多时间和注意力，放在背包本身的制作环节上。虽然还有些功能正在慢慢研究，但目前用下来感觉挺不错的，希望开发者以后能增加一些新手教程。我觉得对刚开始接触 MYOG、很有兴趣琢磨户外装备的 DIY 手工人群，这个工具应该会很有帮助。
+  en:
+    name: Mr.Ahbu
+    text: I recently got into MYOG (Make Your Own Gear) and wanted to try making a lightweight backpack. Once I got started, I realized what a headache it was just to deal with the pattern. Then someone in an outdoor gear group recommended Coutto Sew. They said I could project a digital pattern onto fabric at full scale and save myself a lot of work. I already had a projector, so I gave it a try. After importing the pattern PDF on my iPad and playing around with it for a bit, I got it working. It was easier than I expected. My favorite part is skipping the printing, trimming, and taping, so I can spend more time and attention actually making the backpack. I’m still exploring some of the features, but I’ve had a good experience so far. I hope the developers add some beginner tutorials. I think this would be really helpful for anyone new to MYOG who loves tinkering with outdoor gear.
+  ja:
+    name: Mr.Ahbu
+    text: 最近、MYOG（アウトドア用品の自作）を始めて、軽量バックパックを作ってみようと思いました。ところが、いざ始めてみると型紙の準備だけでも大変で、頭を抱えていました。そんなとき、アウトドア用品のグループで Coutto Sew を勧めている人を見かけました。デジタルの型紙をプロジェクターで生地に実寸投影できて、手間が減るというので、ちょうどプロジェクターを持っていたこともあり、試してみました。iPad に型紙の PDF を読み込んで少し触ってみたら、すぐに使えるようになりました。思ったより簡単でした。一番気に入ったのは、印刷したり、紙を切ったり、貼り合わせたりする手間がなくなって、バックパックを作ること自体に時間と気持ちを向けられることです。まだ試している機能もありますが、今のところ使い心地はかなりいいです。今後、初心者向けのチュートリアルが増えるとうれしいです。MYOG を始めたばかりで、アウトドア用品を自作するのが好きな人には、とても役立つツールだと思います。
+  ko:
+    name: Mr.Ahbu
+    text: 최근에 MYOG(아웃도어 장비 직접 만들기)를 시작해서 가벼운 배낭을 만들어 보고 싶었어요. 막상 시작하니 패턴을 준비하는 것부터 만만치 않더라고요. 그러다 아웃도어 장비 모임에서 Coutto Sew를 추천하는 글을 봤어요. 프로젝터로 디지털 패턴을 원단에 실물 크기로 투사할 수 있어서 손이 덜 간다고 하길래, 마침 프로젝터도 있어서 써 봤어요. iPad에 패턴 PDF를 불러오고 잠깐 이것저것 만져 보니 금방 쓸 수 있었어요. 생각보다 쉽더라고요. 가장 마음에 드는 건 인쇄하고, 종이를 자르고, 이어 붙이는 과정을 건너뛰고 배낭을 만드는 데 시간과 집중력을 더 쓸 수 있다는 점이에요. 아직 익혀 가는 기능도 있지만 지금까지는 꽤 만족스러워요. 앞으로 초보자용 튜토리얼이 추가되면 좋겠어요. MYOG를 막 시작했고 아웃도어 장비를 직접 만드는 데 관심 있는 분들에게 도움이 많이 될 것 같아요.
+
+- source: app_store
+  rating: 5
+  zh-CN:
+    name: Yeeze
+    text: 我大部分是花布，线条真很清晰，白天都可以裁布，以前别的软件都是要晚上才能用。纽扣App是我目前用的最顺手的一款，希望纽扣越做越好，功能越来越强大。
+  en:
+    name: Yeeze
+    text: I mostly work with patterned fabrics, and the lines are so clear that I can cut in daylight. With other apps, I used to have to wait until nighttime. Coutto Sew is the easiest one for me to use so far. I hope it keeps getting better and adds even more features.
+  ja:
+    name: Yeeze
+    text: 柄物の生地を使うことが多いのですが、線が本当にはっきり見えるので昼間でも裁断できます。以前はほかのアプリだと夜まで待たないと使えませんでした。今まで使った中では Coutto Sew が一番使いやすいです。これからもさらに使いやすくなって、機能も増えるとうれしいです。
+  ko:
+    name: Yeeze
+    text: 무늬 있는 원단을 주로 쓰는데 선이 정말 선명해서 낮에도 재단할 수 있어요. 예전에 쓰던 앱은 밤이 되어야 쓸 수 있었거든요. 지금까지 써 본 앱 중에서는 Coutto Sew가 제일 손에 익고 편해요. 앞으로 더 좋아지고 기능도 더 많아지면 좋겠어요.
+
+- source: app_store
+  rating: 5
+  zh-CN:
+    name: 了飞
+    text: 以前 PLT 转 PDF 格式，拼接 A4 纸样，打印纸样需要用几个软件，有的还要在电脑上操作。现在在手机上用纽扣缝纫就都搞定了。投影仪裁剪也很方便，校准很准！完美，省了我很多时间。
+  en:
+    name: Liao Fei
+    text: I used to need several apps to convert PLT files to PDF, assemble A4 patterns, and print them. Some of that had to be done on a computer. Now I can do it all on my phone with Coutto Sew. Cutting with a projector is convenient too, and the calibration is spot on! Perfect. It’s saved me a lot of time.
+  ja:
+    name: リャオ・フェイ
+    text: 以前は、PLT を PDF に変換して、A4 の型紙をつなぎ合わせて印刷するのに、いくつものソフトを使っていました。パソコンでしかできない作業もありました。今は Coutto Sew があればスマホだけで全部できます。プロジェクターでの裁断も便利で、キャリブレーションも正確！ おかげでかなり時間を節約できました。最高です。
+  ko:
+    name: 랴오페이
+    text: 예전에는 PLT를 PDF로 바꾸고, A4 패턴을 이어 붙이고, 인쇄하려면 여러 프로그램이 필요했어요. 일부 작업은 컴퓨터에서 해야 했고요. 이제는 휴대폰에서 Coutto Sew 하나로 다 해결돼요. 프로젝터로 재단하는 것도 편하고 보정도 아주 정확해요! 덕분에 시간을 많이 아꼈어요.
+
+- source: xiaohongshu
+  image:
+    path: /images/reviews/pic_liao.webp
+    width: 900
+    height: 708
+  zh-CN:
+    image_alt: 裁切垫上的纸样与投影轮廓对比
+    name: 了雾鹿
+    text: 调好之后特意拿牛皮纸和投影对比一下，基本没有误差。
+  en:
+    image_alt: Comparing a paper pattern against its projected outline on a cutting mat
+    name: Liao Wulu
+    text: After calibrating, I checked the projection against my kraft paper pattern. They matched almost exactly.
+  ja:
+    image_alt: カッティングマットの上で紙の型紙と投影した輪郭を比較
+    name: リャオ・ウールー
+    text: 調整したあと、念のためクラフト紙の型紙と投影した線を見比べてみましたが、ほとんどずれがありませんでした。
+  ko:
+    image_alt: 재단 매트 위에서 종이 패턴과 투사된 윤곽선을 비교하는 모습
+    name: 랴오우루
+    text: 보정을 마친 뒤 크라프트지에 있는 패턴과 투사된 선을 일부러 비교해 봤는데, 거의 차이가 없었어요.
+
+- source: xiaohongshu
+  image:
+    path: /images/reviews/pic_momo.webp
+    width: 900
+    height: 773
+  zh-CN:
+    image_alt: 裁剪台和布料上的绿色纸样投影
+    name: momo
+    text: 太好用了
+  en:
+    image_alt: Green pattern lines projected onto a cutting table and fabric
+    name: momo
+    text: It works so well!
+  ja:
+    image_alt: 裁断台と生地に投影された緑色の型紙の線
+    name: momo
+    text: すごく使いやすいです！
+  ko:
+    image_alt: 재단대와 원단에 투사된 초록색 패턴 선
+    name: momo
+    text: 정말 쓰기 좋아요!
+
+- source: xiaohongshu
+  zh-CN:
+    name: 打打
+    text: 太好用了，我的 300 Pro 投影仪连接成功了，迅速裁了四件T恤，根本没想到会这么快。投影 + 纽扣 App，是个人玩家工业革命的开始啊，太牛了！
+  en:
+    name: Dada
+    text: This is so good! I got my 300 Pro projector connected and cut out four T-shirts in no time. I had no idea it could be this fast. A projector plus Coutto Sew feels like the start of an industrial revolution for home sewists. Seriously amazing!
+  ja:
+    name: ダーダー
+    text: すごく使いやすいです！ 300 Pro のプロジェクターを無事につなげて、Tシャツ4枚分をあっという間に裁断できました。こんなに早いとは思いませんでした。プロジェクターと Coutto Sew の組み合わせ、趣味で縫う人の産業革命の始まりみたいです。本当にすごい！
+  ko:
+    name: 다다
+    text: 정말 좋아요! 제 300 Pro 프로젝터를 연결하는 데 성공해서 티셔츠 네 장 분량을 금방 재단했어요. 이렇게 빠를 줄은 몰랐어요. 프로젝터에 Coutto Sew까지, 취미로 바느질하는 사람들에게는 산업혁명의 시작 같아요. 정말 대단해요!
