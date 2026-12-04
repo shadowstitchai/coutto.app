@@ -6,21 +6,17 @@
         {% assign copy = review[home_lang] %}
         <article class="review-card">
           <header class="review-header">
-            <span class="review-avatar" aria-hidden="true">
-              {% if review.avatar %}
-                <img src="{{ review.avatar | relative_url }}" alt="" width="40" height="40" loading="lazy">
-              {% elsif review.source == 'app_store' %}
-                <img src="{{ '/images/reviews/apple.svg' | relative_url }}" alt="" width="15" height="15">
-              {% else %}
-                <img src="{{ '/images/reviews/xiaohongshu.svg' | relative_url }}" alt="" width="22" height="15">
-              {% endif %}
-            </span>
-            <div>
+            <div class="review-byline">
               <h3>{{ copy.name | escape }}</h3>
-              <p class="review-source">
-                {% if review.source == 'app_store' %}{{ labels.review_app_store }}{% else %}{{ labels.review_xiaohongshu }}{% endif %}
-              </p>
+              {% if review.source == 'app_store' %}
+                <img src="{{ '/images/reviews/apple.svg' | relative_url }}" alt="" width="16" height="16">
+              {% else %}
+                <img src="{{ '/images/reviews/xiaohongshu.svg' | relative_url }}" alt="" width="36" height="24">
+              {% endif %}
             </div>
+            <p class="review-source">
+              {% if review.source == 'app_store' %}{{ labels.review_app_store }}{% else %}{{ labels.review_xiaohongshu }}{% endif %}
+            </p>
           </header>
           {% if review.source == 'app_store' and review.rating %}
             <div class="review-rating" role="img" aria-label="{{ labels.review_rating | replace: '%rating%', review.rating | escape }}">
