@@ -1,7 +1,7 @@
 <div class='header'>
   <div class="container">
     {% assign brand_locale = site.data.menus.languages[page.lang] %}
-    <a class="site-brand" href="{{ brand_locale.home | default: '/' | relative_url }}">{% if page.layout == 'home' or page.layout == 'blog' or page.layout == 'post' or page.layout == 'legal' or page.layout == 'pricing-zh' %}<span class="brand-icon"><img src="{{ '/favicon-32.png' | relative_url }}" alt="" width="24" height="24" /></span>{% unless page.lang == 'en' or page.lang == 'ja' or page.lang == 'ko' %}<span>纽扣缝纫</span>{% endunless %}<span class="brand-english">Coutto Sew</span>{% else %}{{ site.title | escape }}{% endif %}</a>
+    <a class="site-brand" href="{{ brand_locale.home | default: '/' | relative_url }}">{% if page.layout == 'home' or page.layout == 'blog' or page.layout == 'post' or page.layout == 'legal' or page.layout == 'pricing-zh' %}<span class="brand-icon"><img src="{{ '/favicon-32.png' | relative_url }}" alt="" width="24" height="24" /></span>{% unless page.lang == 'en' or page.lang == 'ja' or page.lang == 'ko' %}<span>纽扣缝纫</span>{% endunless %}<span class="brand-english">Coutto</span>{% else %}{{ site.title | escape }}{% endif %}</a>
     <div class="header-navigation">
       {% include main-menu.html %}
       {% include language-switcher.html %}

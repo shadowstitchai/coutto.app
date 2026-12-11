@@ -53,16 +53,16 @@ order: 1
 
 ![휴대폰 화면을 프로젝터에 미러링하는 모습]({{ "/images/blog/complete-guide-to-projector-sewing/img-027.avif" | relative_url }})
 
-## 4단계. Coutto Sew에서 실물 크기로 맞춰 투사하기
+## 4단계. Coutto에서 실물 크기로 맞춰 투사하기
 
-Coutto Sew에서 투사 화면을 빠르게 보정하고 패턴 파일도 함께 관리할 수 있어요.
+Coutto에서 투사 화면을 빠르게 보정하고 패턴 파일도 함께 관리할 수 있어요.
 
 - **빠른 크기 보정**. 실제로 잰 치수를 입력하면 앱이 투사 화면의 배율을 맞춰 패턴이 실물 크기로 보이게 해요.
 - **색상 반전**. 원단 색에 맞춰 패턴 색을 반전하면 선이 더 잘 보여요.
 - **패턴 방향 바꾸기**. 패턴을 회전하거나 뒤집고 좌우 대칭으로 바꿔 재단하기 좋은 방향으로 배치할 수 있어요.
 - **PDF 패턴 합치기**. Letter나 A4 크기로 나뉜 PDF 패턴을 앱에서 이어 붙일 수 있어요.
 
-![Coutto Sew의 패턴 목록]({{ "/images/blog/complete-guide-to-projector-sewing/img-039.avif" | relative_url }})
+![Coutto의 패턴 목록]({{ "/images/blog/complete-guide-to-projector-sewing/img-039.avif" | relative_url }})
 
 ![투사 격자의 가로와 세로 치수 입력 화면]({{ "/images/blog/complete-guide-to-projector-sewing/img-040.avif" | relative_url }})
 
@@ -87,7 +87,7 @@ Coutto Sew에서 투사 화면을 빠르게 보정하고 패턴 파일도 함께
 - 커팅 매트
 - 프로젝터 거치대
 - 패턴 누름쇠와 로터리 커터
-- Coutto Sew
+- Coutto
 
 ![프로젝터 재단에 필요한 장비와 도구]({{ "/images/blog/complete-guide-to-projector-sewing/img-053.avif" | relative_url }})
 
@@ -105,10 +105,10 @@ Coutto Sew에서 투사 화면을 빠르게 보정하고 패턴 파일도 함께
 
 ![재단대 가장자리에 고정한 프로젝터 거치대와 커팅 매트]({{ "/images/blog/complete-guide-to-projector-sewing/img-054.avif" | relative_url }})
 
-## Coutto Sew 커뮤니티에 함께해요
+## Coutto 커뮤니티에 함께해요
 
 샤오훙슈(REDnote)에서 **‘纽扣缝纫’**을 검색해 주세요. 프로젝터 재단을 처음 해 보는 분도, 이미 익숙한 분도 환영해요.
 
 - 경험이 있는 사용자에게 궁금한 점을 물어보세요.
 - 작업 경험과 노하우를 서로 나눠 보세요.
-- Coutto Sew의 새 기능과 업데이트 소식을 확인하세요.
+- Coutto의 새 기능과 업데이트 소식을 확인하세요.

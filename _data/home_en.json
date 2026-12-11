@@ -35,7 +35,7 @@
     {
       "question": "Prepare for projector cutting?",
       "answers": [
-        "You will need a projector, cutting mat, tape measure, and a phone or tablet with Coutto Sew installed.",
+        "You will need a projector, cutting mat, tape measure, and a phone or tablet with Coutto installed.",
         "Mirror your phone to the projector with casting software, then calibrate in the app; for raster pattern images, set the real-world size first.",
         "Recalibrate after moving the projector or changing length units so the projection stays accurate."
       ]
@@ -68,14 +68,14 @@
     {
       "question": "Supported devices?",
       "answers": [
-        "Coutto Sew is available on iPhone and iPad. The Android version is coming soon.",
+        "Coutto is available on iPhone, iPad, and Android phones and tablets.",
         "An iPad gives you a larger screen for adjusting the projection and cutting fabric."
       ]
     },
     {
       "question": "Supported OS versions?",
       "answers": [
-        "Coutto Sew requires iOS 17 or later on iPhone and iPadOS 17 or later on iPad.",
+        "Coutto requires iOS 17 or later on iPhone and iPadOS 17 or later on iPad.",
         "Keep your system and the app up to date for the best experience and compatibility."
       ]
     },

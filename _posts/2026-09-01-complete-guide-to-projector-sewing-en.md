@@ -55,22 +55,22 @@ Correctly installing and setting up the projector is the basis for accurate patt
 
 ![Mirror Your Phone to the Projector]({{ "/images/blog/complete-guide-to-projector-sewing/img-027.avif" | relative_url }})
 
-## Step 4 Use the Coutto Sew for Calibration and Projection
+## Step 4 Use the Coutto for Calibration and Projection
 
-The Coutto Sew App can quickly calibrate the projected image and provides powerful pattern-management features.
+The Coutto App can quickly calibrate the projected image and provides powerful pattern-management features.
 
 - **Quick calibration**: Automatically calibrate the projected image according to the measurements entered, ensuring accurate projected pattern dimensions.
 - **Color inversion**: Invert the pattern colors to improve the visibility of pattern lines on different fabrics.
 - **Pattern operations**: Easily rotate, flip and mirror patterns to suit different cutting needs.
 - **PDF tiling**: Supports digital assembly of Letter/A4-size PDF patterns.
 
-![Use the Coutto Sew for Calibration and Projection]({{ "/images/blog/complete-guide-to-projector-sewing/img-039.avif" | relative_url }})
+![Use the Coutto for Calibration and Projection]({{ "/images/blog/complete-guide-to-projector-sewing/img-039.avif" | relative_url }})
 
-![Use the Coutto Sew for Calibration and Projection]({{ "/images/blog/complete-guide-to-projector-sewing/img-040.avif" | relative_url }})
+![Use the Coutto for Calibration and Projection]({{ "/images/blog/complete-guide-to-projector-sewing/img-040.avif" | relative_url }})
 
-![Use the Coutto Sew for Calibration and Projection]({{ "/images/blog/complete-guide-to-projector-sewing/img-041.avif" | relative_url }})
+![Use the Coutto for Calibration and Projection]({{ "/images/blog/complete-guide-to-projector-sewing/img-041.avif" | relative_url }})
 
-![Use the Coutto Sew for Calibration and Projection]({{ "/images/blog/complete-guide-to-projector-sewing/img-042.avif" | relative_url }})
+![Use the Coutto for Calibration and Projection]({{ "/images/blog/complete-guide-to-projector-sewing/img-042.avif" | relative_url }})
 
 ## Practical Tips for Projector Sewing
 
@@ -91,7 +91,7 @@ Helping you use projector sewing more efficiently and maximize fabric utilizatio
 - Cutting mat
 - Projector mount
 - Pattern weights and rotary cutter
-- Coutto Sew
+- Coutto
 
 ![Equipment and Tools Needed for Projector Sewing]({{ "/images/blog/complete-guide-to-projector-sewing/img-053.avif" | relative_url }})
 
@@ -109,11 +109,11 @@ Projector sewing projects digital patterns directly onto fabric for fast cutting
 
 ![Projector Sewing Makes Sewing Easier]({{ "/images/blog/complete-guide-to-projector-sewing/img-054.avif" | relative_url }})
 
-## Join the Coutto Sew Community
+## Join the Coutto Community
 
-**Search for “纽扣缝纫” on Xiaohongshu to find us.** Whether you are a beginner or an experienced user, the Coutto Sew community can provide the support and resources you need.
+**Search for “纽扣缝纫” on Xiaohongshu to find us.** Whether you are a beginner or an experienced user, the Coutto community can provide the support and resources you need.
 
 - An active community of experienced users
 - Get help and answers to questions
 - Share experience and tips
-- Learn about updates and features of the Coutto Sew
+- Learn about updates and features of the Coutto

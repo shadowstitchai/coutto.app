@@ -6,7 +6,7 @@ translation_url: /zh/privacypolicy/
 translation_lang: zh-CN
 include_in_header: false
 permalink: /en/privacypolicy/
-description: "Privacy Policy for Coutto Sew: how we collect, use, store, and protect your personal information."
+description: "Privacy Policy for Coutto: how we collect, use, store, and protect your personal information."
 ---
 
 **Last updated**  
@@ -14,7 +14,7 @@ August 2026
 
 # Privacy Policy
 
-Welcome to **Coutto Sew** ("we", "our", or "the App"). We respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, store, share, and safeguard information when you use our mobile application (iOS and Android), website at [coutto.app](https://coutto.app), and related services.
+Welcome to **Coutto** ("we", "our", or "the App"). We respect your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, store, share, and safeguard information when you use our mobile application (iOS and Android), website at [coutto.app](https://coutto.app), and related services.
 
 By using the App, you acknowledge that you have read and understood this policy. If you do not agree, please do not use our services.
 

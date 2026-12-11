@@ -176,11 +176,11 @@ Almost any projector can be used for sewing projection. The key is to choose one
 
 ![Magcubic projector]({{ "/images/blog/how-to-choose-a-sewing-projector/img-056.avif" | relative_url }})
 
-## Join the Coutto Sew Community
+## Join the Coutto Community
 
-**Search for “纽扣缝纫” on Xiaohongshu to find us.** Whether you are a beginner or an experienced user, the Coutto Sew community can provide the support and resources you need.
+**Search for “纽扣缝纫” on Xiaohongshu to find us.** Whether you are a beginner or an experienced user, the Coutto community can provide the support and resources you need.
 
 - An active community of experienced users
 - Get help and answers to questions
 - Share experience and tips
-- Learn about updates and features of the Coutto Sew
+- Learn about updates and features of the Coutto

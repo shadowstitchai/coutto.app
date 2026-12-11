@@ -15,18 +15,24 @@ bodyClass: "page-home"
     <div class="hero-copy">
       {{ content }}
       <div class="app-downloads">
-        <div class="ios-download">
-          <a href="https://apps.apple.com/app/id6797682018" aria-describedby="ios-qr-caption">
+        {% assign platforms = 'ios,android' | split: ',' %}
+        {% for platform in platforms %}
+        <div class="app-download app-download-{{ platform }}">
+          {% if platform == 'ios' %}
+          <a href="https://apps.apple.com/app/id6797682018" aria-describedby="{{ platform }}-qr-caption">
             <img src="{{ '/images/badges/app-store.svg' | relative_url }}" alt="{{ labels.app_store | escape }}" width="148" height="48" />
           </a>
-          <div class="ios-qr-popup">
-            <img src="{{ '/images/badges/ios-qr-code.png' | relative_url }}" alt="{{ labels.qr_alt | escape }}" width="180" height="180" />
-            <span id="ios-qr-caption">{{ labels.qr_caption }}</span>
+          {% else %}
+          <a href="https://sj.qq.com/appdetail/app.coutto.jade" aria-describedby="{{ platform }}-qr-caption">
+            <img src="{{ labels.android_badge | relative_url }}" alt="{{ labels.android_alt | escape }}" width="144" height="48" />
+          </a>
+          {% endif %}
+          <div class="app-qr-popup">
+            <img src="{{ '/images/badges/download-qr-code.svg' | relative_url }}" alt="" width="180" height="180" />
+            <span id="{{ platform }}-qr-caption">{{ labels.qr_caption | escape }}</span>
           </div>
         </div>
-        <button type="button" aria-disabled="true" title="{{ labels.android_soon | escape }}" aria-label="{{ labels.android_label | escape }}">
-          <img src="{{ labels.android_badge | relative_url }}" alt="{{ labels.android_alt | escape }}" width="{{ labels.android_width }}" height="48" />
-        </button>
+        {% endfor %}
       </div>
       <div class="social-network" role="group" aria-label="{{ labels.social_label | escape }}">
         <div class="social-icons">

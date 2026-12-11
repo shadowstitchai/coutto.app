@@ -156,10 +156,10 @@ order: 3
 
 ![Magcubic 프로젝터]({{ "/images/blog/how-to-choose-a-sewing-projector/img-056.avif" | relative_url }})
 
-## Coutto Sew 커뮤니티에 함께해요
+## Coutto 커뮤니티에 함께해요
 
 샤오훙슈(REDnote)에서 **‘纽扣缝纫’**을 검색해 주세요. 프로젝터 재단을 처음 해 보는 분도, 이미 익숙한 분도 환영해요.
 
 - 경험이 있는 사용자에게 궁금한 점을 물어보세요.
 - 작업 경험과 노하우를 서로 나눠 보세요.
-- Coutto Sew의 새 기능과 업데이트 소식을 확인하세요.
+- Coutto의 새 기능과 업데이트 소식을 확인하세요.

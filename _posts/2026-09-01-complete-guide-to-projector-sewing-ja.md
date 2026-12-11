@@ -53,16 +53,16 @@ order: 1
 
 ![スマートフォンの画面をプロジェクターにミラーリング]({{ "/images/blog/complete-guide-to-projector-sewing/img-027.avif" | relative_url }})
 
-## ステップ4：Coutto Sewで実寸に合わせて投影する
+## ステップ4：Couttoで実寸に合わせて投影する
 
-Coutto Sewでは、投影サイズの調整と型紙の管理を同じアプリで行えます。
+Couttoでは、投影サイズの調整と型紙の管理を同じアプリで行えます。
 
 - **投影サイズを調整**。測った寸法を入力すると、投影した型紙が実寸になるよう、アプリが縮尺を合わせます。
 - **色を反転**。生地の色に合わせて型紙の色を反転し、線を見やすくできます。
 - **型紙の向きを変更**。回転、反転、鏡像表示を使って、裁断する生地に合わせて型紙の向きを調整できます。
 - **分割されたPDFを結合**。レターサイズやA4に分かれたPDF型紙をアプリ上でつなげられます。
 
-![Coutto Sewの型紙一覧]({{ "/images/blog/complete-guide-to-projector-sewing/img-039.avif" | relative_url }})
+![Couttoの型紙一覧]({{ "/images/blog/complete-guide-to-projector-sewing/img-039.avif" | relative_url }})
 
 ![投影グリッドの縦と横の寸法を入力して調整]({{ "/images/blog/complete-guide-to-projector-sewing/img-040.avif" | relative_url }})
 
@@ -87,7 +87,7 @@ Coutto Sewでは、投影サイズの調整と型紙の管理を同じアプリ�
 - カッティングマット
 - プロジェクタースタンド
 - 型紙用のおもりとロータリーカッター
-- Coutto Sew
+- Coutto
 
 ![プロジェクター裁断に使う機材と道具]({{ "/images/blog/complete-guide-to-projector-sewing/img-053.avif" | relative_url }})
 
@@ -105,10 +105,10 @@ Coutto Sewでは、投影サイズの調整と型紙の管理を同じアプリ�
 
 ![作業台の縁に固定したプロジェクタースタンドとカッティングマット]({{ "/images/blog/complete-guide-to-projector-sewing/img-054.avif" | relative_url }})
 
-## Coutto Sew のコミュニティに参加しませんか？
+## Coutto のコミュニティに参加しませんか？
 
 小紅書（REDnote）で **「纽扣缝纫」** と検索してください。プロジェクター裁断を始めたばかりの方も、すでに使いこなしている方も歓迎します。
 
 - 経験のあるユーザーに質問する
 - 使い方のコツや作業の工夫を共有する
-- Coutto Sew の新機能やアップデート情報をチェックする
+- Coutto の新機能やアップデート情報をチェックする

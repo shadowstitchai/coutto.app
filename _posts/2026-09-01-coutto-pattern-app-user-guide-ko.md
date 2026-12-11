@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "Coutto Sew 사용 가이드"
+title: "Coutto 사용 가이드"
 date: "2026-09-01 00:00:00 +0800"
 lang: "ko"
 permalink: "/ko/2026/09/coutto-pattern-app-user-guide/"
@@ -25,20 +25,20 @@ order: 2
 
 ## 1단계. 투사 크기 보정하기
 
-Coutto Sew의 투사 격자를 써서 실제 재단면에 맞게 투사 크기를 조정해요.
+Coutto의 투사 격자를 써서 실제 재단면에 맞게 투사 크기를 조정해요.
 
 ### 격자로 실물 크기 맞추기
 
 - 앱에서 격자의 네 모서리를 끌어서 투사된 격자선이 커팅 매트의 눈금선과 정확히 겹치도록 맞춰 주세요.
-- 투사 격자가 커팅 매트에 비치는 범위의 가로와 세로를 잰 뒤, 측정한 값을 Coutto Sew에 입력하세요.
+- 투사 격자가 커팅 매트에 비치는 범위의 가로와 세로를 잰 뒤, 측정한 값을 Coutto에 입력하세요.
 
 ![투사 격자선을 커팅 매트의 눈금선에 맞추는 모습]({{ "/images/blog/coutto-pattern-app-user-guide/img-021.avif" | relative_url }})
 
-![Coutto Sew의 투사 크기 보정 화면]({{ "/images/blog/coutto-pattern-app-user-guide/img-020.avif" | relative_url }})
+![Coutto의 투사 크기 보정 화면]({{ "/images/blog/coutto-pattern-app-user-guide/img-020.avif" | relative_url }})
 
 ## 2단계. 원단에 패턴 투사하기
 
-크기 보정이 끝나면 Coutto Sew에서 패턴을 원단에 실물 크기로 투사해요.
+크기 보정이 끝나면 Coutto에서 패턴을 원단에 실물 크기로 투사해요.
 
 - **색상 반전**. 원단 색에 맞춰 패턴 색을 반전하면 패턴 선이 더 잘 보여요.
 - **패턴 방향 바꾸기**. 패턴 조각을 회전하거나 뒤집고 좌우 대칭으로 바꿔 재단하기 편한 방향으로 놓을 수 있어요.
@@ -49,7 +49,7 @@ Coutto Sew의 투사 격자를 써서 실제 재단면에 맞게 투사 크기�
 
 ## 필요한 경우. 분할된 PDF 패턴 합치기
 
-여러 장의 A4에 나뉜 PDF 패턴은 보통 출력한 뒤 붙여서 써요. Coutto Sew의 패턴 합치기를 사용하면 앱에서 페이지를 이어 붙여 여러 장에 걸친 패턴 조각을 온전한 모양으로 만들 수 있어요.
+여러 장의 A4에 나뉜 PDF 패턴은 보통 출력한 뒤 붙여서 써요. Coutto의 패턴 합치기를 사용하면 앱에서 페이지를 이어 붙여 여러 장에 걸친 패턴 조각을 온전한 모양으로 만들 수 있어요.
 
 ### 세 단계로 PDF 패턴 합치기
 
@@ -90,10 +90,10 @@ Coutto Sew의 투사 격자를 써서 실제 재단면에 맞게 투사 크기�
 
 ![디지털 패턴을 투사하는 모습]({{ "/images/blog/coutto-pattern-app-user-guide/img-035.avif" | relative_url }})
 
-## Coutto Sew 커뮤니티에 함께해요
+## Coutto 커뮤니티에 함께해요
 
 샤오훙슈(REDnote)에서 **‘纽扣缝纫’**을 검색해 주세요. 프로젝터 재단을 처음 해 보는 분도, 이미 익숙한 분도 환영해요.
 
 - 경험이 있는 사용자에게 궁금한 점을 물어보세요.
 - 작업 경험과 노하우를 서로 나눠 보세요.
-- Coutto Sew의 새 기능과 업데이트 소식을 확인하세요.
+- Coutto의 새 기능과 업데이트 소식을 확인하세요.

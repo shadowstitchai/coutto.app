@@ -89,7 +89,7 @@ HY450C 뒷면의 나사 구멍 4개는 시중의 VESA 거치대와 간격이 달
 
 ### 3D 프린터가 없는 경우
 
-요청이 많으면 Coutto Sew에서 출력 대행을 검토할 예정이에요. 변환 어댑터가 필요하다면 댓글로 알려 주세요.
+요청이 많으면 Coutto에서 출력 대행을 검토할 예정이에요. 변환 어댑터가 필요하다면 댓글로 알려 주세요.
 
 ![Bambu Lab의 MakerWorld]({{ "/images/blog/hy450c-vesa-projector-stand/img-025.avif" | relative_url }})
 
@@ -97,10 +97,10 @@ HY450C 뒷면의 나사 구멍 4개는 시중의 VESA 거치대와 간격이 달
 
 ![VESA 변환 어댑터를 3D 프린터로 출력하는 과정]({{ "/images/blog/hy450c-vesa-projector-stand/img-028.avif" | relative_url }})
 
-## Coutto Sew 커뮤니티에 함께해요
+## Coutto 커뮤니티에 함께해요
 
 샤오훙슈(REDnote)에서 **‘纽扣缝纫’**을 검색해 주세요. 프로젝터 재단을 처음 해 보는 분도, 이미 익숙한 분도 환영해요.
 
 - 경험이 있는 사용자에게 궁금한 점을 물어보세요.
 - 작업 경험과 노하우를 서로 나눠 보세요.
-- Coutto Sew의 새 기능과 업데이트 소식을 확인하세요.
+- Coutto의 새 기능과 업데이트 소식을 확인하세요.

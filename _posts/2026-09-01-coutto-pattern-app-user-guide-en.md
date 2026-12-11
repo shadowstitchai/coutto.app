@@ -1,6 +1,6 @@
 ---
 layout: "post"
-title: "Coutto Sew User Guide"
+title: "Coutto User Guide"
 date: "2026-09-01 00:00:00 +0800"
 lang: "en"
 permalink: "/en/2026/09/coutto-pattern-app-user-guide/"
@@ -8,7 +8,7 @@ translation_url: "/zh/2026/09/coutto-pattern-app-user-guide/"
 translation_lang: "zh-CN"
 translation_key: "coutto-pattern-app-user-guide"
 image: "/images/blog/coutto-pattern-app-user-guide/img-021.avif"
-description: "Coutto Sew guide: calibrate the projection grid, then project digital patterns onto fabric at real size before you cut."
+description: "Coutto guide: calibrate the projection grid, then project digital patterns onto fabric at real size before you cut."
 order: 2
 ---
 
@@ -27,12 +27,12 @@ order: 2
 
 ## Step 1: Calibration
 
-The Coutto Sew provides a quick way to calibrate the projected image.
+The Coutto provides a quick way to calibrate the projected image.
 
 ### Quick Calibration in Two Steps
 
 - Drag the four corners of the grid in the app so that they align with the grid on the cutting mat. Continue until the projected grid and the cutting-mat grid are fully aligned.
-- Read the height and width covered by the projected grid on the cutting mat, then enter the measured length and width in the Coutto Sew.
+- Read the height and width covered by the projected grid on the cutting mat, then enter the measured length and width in the Coutto.
 
 ![Aligning the projected grid with the cutting mat]({{ "/images/blog/coutto-pattern-app-user-guide/img-021.avif" | relative_url }})
 
@@ -40,7 +40,7 @@ The Coutto Sew provides a quick way to calibrate the projected image.
 
 ## Step 2: Projection
 
-The Coutto Sew can project patterns onto fabric at the correct scale.
+The Coutto can project patterns onto fabric at the correct scale.
 
 - **Color Inversion**: Invert the pattern colors to improve the visibility of pattern lines on different fabrics.
 - **Pattern Operations**: Easily rotate, flip and mirror patterns to suit different cutting needs.
@@ -51,7 +51,7 @@ The Coutto Sew can project patterns onto fabric at the correct scale.
 
 ## Optional: Tiling
 
-If your PDF pattern is A4 size and normally needs to be printed and assembled before use, you can use the Coutto Sew's digital tiling feature to join pattern pieces divided across several pages into complete pieces.
+If your PDF pattern is A4 size and normally needs to be printed and assembled before use, you can use the Coutto's digital tiling feature to join pattern pieces divided across several pages into complete pieces.
 
 ### Complete PDF Tiling in Three Steps
 
@@ -92,11 +92,11 @@ Projector sewing projects digital patterns directly onto fabric for fast cutting
 
 ![Digital pattern projection]({{ "/images/blog/coutto-pattern-app-user-guide/img-035.avif" | relative_url }})
 
-## Join the Coutto Sew Community
+## Join the Coutto Community
 
-**Search for “纽扣缝纫” on Xiaohongshu to find us.** Whether you are a beginner or an experienced user, the Coutto Sew community can provide the support and resources you need.
+**Search for “纽扣缝纫” on Xiaohongshu to find us.** Whether you are a beginner or an experienced user, the Coutto community can provide the support and resources you need.
 
 - An active community of experienced users
 - Get help and answers to questions
 - Share experience and tips
-- Learn about updates and features of the Coutto Sew
+- Learn about updates and features of the Coutto

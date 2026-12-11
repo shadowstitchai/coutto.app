@@ -156,10 +156,10 @@ order: 3
 
 ![Magcubicのプロジェクター]({{ "/images/blog/how-to-choose-a-sewing-projector/img-056.avif" | relative_url }})
 
-## Coutto Sew のコミュニティに参加しませんか？
+## Coutto のコミュニティに参加しませんか？
 
 小紅書（REDnote）で **「纽扣缝纫」** と検索してください。プロジェクター裁断を始めたばかりの方も、すでに使いこなしている方も歓迎します。
 
 - 経験のあるユーザーに質問する
 - 使い方のコツや作業の工夫を共有する
-- Coutto Sew の新機能やアップデート情報をチェックする
+- Coutto の新機能やアップデート情報をチェックする

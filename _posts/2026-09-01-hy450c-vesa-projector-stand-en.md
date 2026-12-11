@@ -92,7 +92,7 @@ The design has been open-sourced and uploaded to Bambu Lab MakerWorld. Search fo
 
 ### If You Do Not Have a 3D Printer
 
-If there is genuine demand, Coutto Sew will consider offering a printing service. Leave a comment stating that you need this VESA adapter.
+If there is genuine demand, Coutto will consider offering a printing service. Leave a comment stating that you need this VESA adapter.
 
 ![MakerWorld]({{ "/images/blog/hy450c-vesa-projector-stand/img-025.avif" | relative_url }})
 
@@ -100,11 +100,11 @@ If there is genuine demand, Coutto Sew will consider offering a printing service
 
 ![3D printing process]({{ "/images/blog/hy450c-vesa-projector-stand/img-028.avif" | relative_url }})
 
-## Join the Coutto Sew Community
+## Join the Coutto Community
 
-**Search for “纽扣缝纫” on Xiaohongshu to find us.** Whether you are a beginner or an experienced user, the Coutto Sew community can provide the support and resources you need.
+**Search for “纽扣缝纫” on Xiaohongshu to find us.** Whether you are a beginner or an experienced user, the Coutto community can provide the support and resources you need.
 
 - An active community of experienced users
 - Get help and answers to questions
 - Share experience and tips
-- Learn about updates and features of the Coutto Sew
+- Learn about updates and features of the Coutto

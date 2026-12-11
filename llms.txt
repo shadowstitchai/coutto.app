@@ -1,4 +1,4 @@
-# Coutto Sew / 纽扣缝纫
+# Coutto / 纽扣缝纫
 
 > Projector sewing and pattern cloud backup. View PLT, DXF, and PDF at real size, then cut, tile, print, and back up patterns in one app.
 
