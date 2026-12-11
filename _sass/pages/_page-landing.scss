@@ -580,7 +580,7 @@ html:has(.screenshot-dialog[open]) {
   font-style: normal;
   font-weight: 900;
   font-display: swap;
-  src: url("../fonts/noto-serif-black-en.ttf") format("truetype");
+  src: url("../fonts/noto-serif-black-latin.woff2") format("woff2");
 }
 
 html[lang="en"] {
