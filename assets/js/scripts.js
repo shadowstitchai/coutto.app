@@ -86,6 +86,19 @@ if (screenshotDialog) {
     });
 }
 
+var screenshotVideo = document.querySelector('.screenshot-video');
+if (screenshotVideo) {
+    var videoObserver = new IntersectionObserver(function(entries, observer) {
+        if (entries.some(function(entry) { return entry.intersectionRatio >= 0.25; })) {
+            observer.disconnect();
+            screenshotVideo.play().catch(function() {
+                // Native controls remain available when autoplay is blocked.
+            });
+        }
+    }, { threshold: 0.25 });
+    videoObserver.observe(screenshotVideo);
+}
+
 var screenshotTrack = document.querySelector('.screenshots-track');
 if (screenshotTrack) {
     var screenshotControls = document.querySelector('.screenshots-controls');

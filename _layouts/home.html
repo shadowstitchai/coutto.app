@@ -51,7 +51,7 @@ bodyClass: "page-home"
   <div id="screenshots-track" class="screenshots-track" tabindex="0" aria-label="{{ labels.scroll }}">
     {% if home_lang == 'zh-CN' %}
     <div class="screenshot-media">
-      <video class="screenshot-video" src="{{ '/images/screenshots/zh-Hans/overview.mp4' | relative_url }}" width="1206" height="2622" autoplay muted playsinline controls aria-label="纽扣缝纫功能演示"></video>
+      <video class="screenshot-video" src="{{ '/images/screenshots/zh-Hans/overview.mp4' | relative_url }}" width="1206" height="2622" muted playsinline controls preload="metadata" aria-label="纽扣缝纫功能演示"></video>
     </div>
     {% endif %}
     {% for screenshot in site.data.home_screenshots %}
