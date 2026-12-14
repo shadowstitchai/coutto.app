@@ -49,17 +49,21 @@ bodyClass: "page-home"
 
 <section class="landing-screenshots container" aria-label="{{ labels.screenshots }}">
   <div id="screenshots-track" class="screenshots-track" tabindex="0" aria-label="{{ labels.scroll }}">
+    {% if home_lang == 'zh-CN' %}
+    <div class="screenshot-media">
+      <video class="screenshot-video" src="{{ '/images/screenshots/zh-Hans/overview.mp4' | relative_url }}" width="1206" height="2622" autoplay muted playsinline controls aria-label="纽扣缝纫功能演示"></video>
+    </div>
+    {% endif %}
     {% for screenshot in site.data.home_screenshots %}
     {% assign alt_key = 'alt_' | append: home_lang %}
-    {% assign file_key = 'file_' | append: home_lang %}
     {% assign screenshot_alt = screenshot[alt_key] | default: screenshot.alt %}
     {% if home_lang == 'zh-CN' %}
       {% assign screenshot_file = screenshot.file %}
     {% else %}
-      {% assign screenshot_file = screenshot[file_key] | default: screenshot.file_en %}
+      {% assign screenshot_file = screenshot.file_en %}
     {% endif %}
-    <button class="screenshot-preview" type="button" aria-label="{{ labels.zoom }}{{ screenshot_alt | escape }}">
-    <img src="{{ '/images/screenshots/' | append: screenshot_file | relative_url }}?v=4" alt="{{ screenshot_alt | escape }}" width="160" height="348" />
+    <button class="screenshot-media screenshot-preview" type="button" aria-label="{{ labels.zoom }}{{ screenshot_alt | escape }}">
+    <img src="{{ '/images/screenshots/' | append: screenshot_file | relative_url }}?v=5" alt="{{ screenshot_alt | escape }}" width="160" height="348" />
     </button>
     {% endfor %}
   </div>

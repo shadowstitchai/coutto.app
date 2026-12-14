@@ -32,50 +32,58 @@
     "alt_ko": "투사 크기 보정"
   },
   {
+    "alt": "智能排料",
+    "alt_en": "Pattern Nesting",
+    "file": "zh-Hans/05-nest.webp",
+    "file_en": "en/05-nest.webp",
+    "alt_ja": "型紙の配置",
+    "alt_ko": "패턴 배치"
+  },
+  {
     "alt": "纸样拼接",
     "alt_en": "Pattern Splicing",
-    "file": "zh-Hans/05-splicing-pattern.webp",
-    "file_en": "en/05-splicing-pattern.webp",
+    "file": "zh-Hans/06-splicing-pattern.webp",
+    "file_en": "en/06-splicing-pattern.webp",
     "alt_ja": "型紙の結合",
     "alt_ko": "패턴 합치기"
   },
   {
     "alt": "纸样打印",
     "alt_en": "Pattern Printing",
-    "file": "zh-Hans/06-print.webp",
-    "file_en": "en/06-print.webp",
+    "file": "zh-Hans/07-print.webp",
+    "file_en": "en/07-print.webp",
     "alt_ja": "型紙の印刷",
     "alt_ko": "패턴 인쇄"
   },
   {
     "alt": "尺寸标定",
     "alt_en": "Size Calibration",
-    "file": "zh-Hans/07-size-setting.webp",
-    "file_en": "en/07-size-setting.webp",
+    "file": "zh-Hans/08-size-setting.webp",
+    "file_en": "en/08-size-setting.webp",
     "alt_ja": "実寸合わせ",
     "alt_ko": "실물 크기 맞추기"
   },
   {
     "alt": "刺绣实景预览",
     "alt_en": "Embroidery Preview",
-    "file": "zh-Hans/08-embroidery-vr-preview.webp",
-    "file_en": "en/08-embroidery-vr-preview.webp",
+    "file": "zh-Hans/09-embroidery-vr-preview.webp",
+    "file_en": "en/09-embroidery-vr-preview.webp",
     "alt_ja": "刺しゅうの仕上がりプレビュー",
     "alt_ko": "자수 미리보기"
   },
   {
     "alt": "使用教程",
     "alt_en": "Tutorials",
-    "file": "zh-Hans/09-tutorials.webp",
-    "file_en": "en/09-tutorials.webp",
+    "file": "zh-Hans/10-tutorials.webp",
+    "file_en": "en/10-tutorials.webp",
     "alt_ja": "使い方ガイド",
     "alt_ko": "사용 가이드"
   },
   {
     "alt": "用户评价",
     "alt_en": "User Reviews",
-    "file": "zh-Hans/10-reviews.webp",
-    "file_en": "en/10-reviews.webp",
+    "file": "zh-Hans/11-reviews.webp",
+    "file_en": "en/11-reviews.webp",
     "alt_ja": "ユーザーレビュー",
     "alt_ko": "사용자 리뷰"
   }

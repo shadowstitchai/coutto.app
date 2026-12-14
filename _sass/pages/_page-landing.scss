@@ -169,20 +169,25 @@
       gap: 8px;
       overflow-x: auto;
       scroll-snap-type: x proximity;
-      .screenshot-preview {
+      .screenshot-media {
         flex: 0 0 160px;
+        min-width: 0;
         scroll-snap-align: start;
+      }
+      .screenshot-preview {
         padding: 0;
         border: 0;
         background: transparent;
         cursor: zoom-in;
       }
-      img {
+      img, .screenshot-video {
         display: block;
         width: 100%;
         height: auto;
         border: 0.5px solid rgba(234, 67, 53, 0.2);
         border-radius: 2px;
+        aspect-ratio: 1206 / 2622;
+        object-fit: contain;
       }
     }
   }
@@ -216,14 +221,14 @@
 
   @include media-breakpoint-up(md) {
     .landing-screenshots .screenshots-track {
-      .screenshot-preview {
+      .screenshot-media {
         flex-basis: calc((100% - 32px) / 3);
       }
     }
   }
 
   @include media-breakpoint-up(lg) {
-    .landing-screenshots .screenshots-track .screenshot-preview {
+    .landing-screenshots .screenshots-track .screenshot-media {
       flex-basis: 180px;
     }
   }
